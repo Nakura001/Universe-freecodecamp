@@ -234,6 +234,26 @@ INSERT INTO public.galaxy VALUES (6, NULL, NULL, 'galaxy6', 100000);
 -- Data for Name: moon; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
+INSERT INTO public.moon VALUES (1, 'moon1', true, 1);
+INSERT INTO public.moon VALUES (2, 'moon2', false, 1);
+INSERT INTO public.moon VALUES (3, 'moon3', true, 2);
+INSERT INTO public.moon VALUES (4, 'moon4', false, 2);
+INSERT INTO public.moon VALUES (5, 'moon5', true, 3);
+INSERT INTO public.moon VALUES (6, 'moon6', false, 3);
+INSERT INTO public.moon VALUES (7, 'moon7', true, 4);
+INSERT INTO public.moon VALUES (8, 'moon8', false, 4);
+INSERT INTO public.moon VALUES (9, 'moon9', true, 5);
+INSERT INTO public.moon VALUES (10, 'moon10', false, 5);
+INSERT INTO public.moon VALUES (11, 'moon11', true, 6);
+INSERT INTO public.moon VALUES (12, 'moon12', false, 6);
+INSERT INTO public.moon VALUES (13, 'moon13', true, 7);
+INSERT INTO public.moon VALUES (14, 'moon14', false, 7);
+INSERT INTO public.moon VALUES (15, 'moon15', true, 8);
+INSERT INTO public.moon VALUES (16, 'moon16', false, 8);
+INSERT INTO public.moon VALUES (17, 'moon17', true, 9);
+INSERT INTO public.moon VALUES (18, 'moon18', false, 9);
+INSERT INTO public.moon VALUES (19, 'moon19', true, 10);
+INSERT INTO public.moon VALUES (20, 'moon20', false, 10);
 
 
 --
@@ -278,7 +298,7 @@ SELECT pg_catalog.setval('public.galaxy_galaxy_id_seq', 6, true);
 -- Name: moon_moon_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.moon_moon_id_seq', 1, false);
+SELECT pg_catalog.setval('public.moon_moon_id_seq', 20, true);
 
 
 --
